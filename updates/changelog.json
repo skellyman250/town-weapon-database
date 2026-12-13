@@ -1,0 +1,12 @@
+{
+  "project": "Town Armory",
+  "current_version": "1.0.0",
+  "updates": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-12",
+      "title": "Database foundation",
+      "changes": ["Created the responsive website shell", "Added searchable weapon catalogue and category filtering", "Established versioned data and update folders"]
+    }
+  ]
+}
