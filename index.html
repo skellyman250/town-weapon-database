@@ -3,35 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10151d">
-  <meta name="description" content="A community-built reference for weapons and attachments in Roblox Town by DecodeUnicode.">
-  <title>Town Armory — Weapon Database</title>
+  <meta name="theme-color" content="#0b1117">
+  <meta name="description" content="Town Loadout Maker — browse weapons, build custom loadouts, and save them in your browser.">
+  <title>Town Loadout Maker</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/app.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="./"><span class="brand-mark">T</span><span>TOWN <b>ARMORY</b><small>COMMUNITY WEAPON DATABASE</small></span></a>
-    <nav><a href="#weapons">Weapons</a><a href="#about">About</a><a href="#updates">Updates</a><a class="github-link" href="https://github.com/skellyman250/town-weapon-database">GitHub ↗</a></nav>
-  </header>
-  <main>
-    <section class="hero">
-      <p class="eyebrow">TOWN BY DECODEUNICODE · COMMUNITY REFERENCE</p>
-      <h1>THE TOWN <span>ARMORY.</span></h1>
-      <p class="hero-copy">A growing reference for weapons, attachments, and verified in-game statistics.</p>
-      <a class="primary-button" href="#weapons">EXPLORE DATABASE <span>→</span></a>
-      <div class="hero-meta"><span><i></i> VERSION 1.0 · FOUNDATION</span><span>IN DEVELOPMENT</span></div>
-    </section>
-    <section id="weapons" class="section">
-      <div class="section-heading"><div><p class="eyebrow">FIELD REFERENCE</p><h2>WEAPON DATABASE</h2></div><span class="counter" id="weapon-count">0 RECORDS</span></div>
-      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Search weapons..." autocomplete="off"></label><select id="category" aria-label="Filter by category"><option value="all">All categories</option></select></div>
-      <div id="weapon-grid" class="weapon-grid" aria-live="polite"></div>
-      <p id="empty-state" class="empty-state">No weapon records yet. Verified entries will appear here as research is completed.</p>
-      <p class="data-note">Statistics are intentionally not displayed until verified against the current game version.</p>
-    </section>
-    <section id="about" class="info-panel"><p class="eyebrow">PROJECT STANDARD</p><h2>ACCURACY FIRST.</h2><p>This database is an independent community project and is not affiliated with DecodeUnicode or Roblox. Every statistic should include a source and the game version in which it was checked. Unconfirmed information will be labeled rather than guessed.</p></section>
-    <section id="updates" class="section updates"><div class="section-heading"><div><p class="eyebrow">CHANGE HISTORY</p><h2>PROJECT UPDATES</h2></div><span class="counter">V1.0</span></div><article class="update-entry"><span class="version-tag">V1.0</span><div><h3>Database foundation</h3><p>Initial website layout, searchable weapon catalogue, category filter, and versioned project structure.</p><small>DECEMBER 12, 2026</small></div></article></section>
-  </main>
-  <footer><span> TOWN ARMORY · COMMUNITY PROJECT</span><a href="https://github.com/skellyman250/town-weapon-database">SOURCE CODE ↗</a></footer>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-page-link="home"><span class="brand-icon">T</span><span><b>TOWN</b> LOADOUT MAKER<small>COMMUNITY TOOL</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page-link="home"><span>⌂</span> Home</button>
+        <button class="nav-item" data-page-link="weapons"><span>▤</span> Weapon Database</button>
+        <button class="nav-item" data-page-link="attachments"><span>⌁</span> Attachments</button>
+        <button class="nav-item" data-page-link="builder"><span>＋</span> Loadout Builder</button>
+        <button class="nav-item" data-page-link="saves"><span>▣</span> My Saves <em id="save-count">0</em></button>
+        <button class="nav-item" data-page-link="guides"><span>ⓘ</span> Rules &amp; Guides</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>LOCAL MODE</span><small>Your saves stay in this browser</small></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand">TOWN <b>LOADOUT MAKER</b></div><div class="topbar-note">TOWN BY DECODEUNICODE <span>•</span> COMMUNITY PROJECT</div><button class="quiet-button" data-page-link="about">About project ↗</button></header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome-block"><div><p class="eyebrow">PERSONAL ARMORY / LOCAL PROFILE</p><h1>Build your <span>loadout.</span></h1><p class="lead">Browse the catalogue, choose your gear, and keep your setups saved right here in your browser.</p><button class="button button-primary" data-page-link="builder">＋ Create a Loadout</button></div><div class="hero-emblem"><div class="emblem-ring">T</div><span>FIELD<br>READY</span></div></div>
+        <div class="stats-strip"><div><strong id="home-weapon-count">8</strong><span>WEAPON ENTRIES</span></div><div><strong id="home-save-count">0</strong><span>SAVED LOADOUTS</span></div><div><strong>LOCAL</strong><span>SAVE LOCATION</span></div></div>
+        <div class="section-title"><div><p class="eyebrow">QUICK ACCESS</p><h2>Your workspace</h2></div></div>
+        <div class="action-grid">
+          <button class="action-card" data-page-link="weapons"><span class="action-icon">▤</span><b>Weapon Database</b><small>Browse primary, secondary, and melee weapons.</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-page-link="attachments"><span class="action-icon">⌁</span><b>Attachments</b><small>Review the attachment options in the sample catalogue.</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-page-link="saves"><span class="action-icon">▣</span><b>My Saves</b><small>Open, edit, duplicate, or delete your loadouts.</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="notice"><span>!</span><p><b>Sample catalogue:</b> the starting weapons, stats, and attachment compatibility are placeholders. They are not confirmed Town by Decode game data yet.</p></div>
+      </section>
+
+      <section class="page" id="page-weapons">
+        <div class="page-heading"><div><p class="eyebrow">FIELD REFERENCE</p><h1>Weapon <span>Database</span></h1><p>Browse the current sample entries and add gear to a loadout.</p></div><button class="button button-primary" data-page-link="builder">＋ Build Loadout</button></div>
+        <div class="filters"><label class="search-field"><span>⌕</span><input id="weapon-search" type="search" placeholder="Search weapons..." autocomplete="off"></label><select id="weapon-category" aria-label="Filter weapons"><option value="all">All categories</option></select></div>
+        <div class="catalogue-grid" id="weapon-grid"></div><p class="empty-state" id="weapon-empty" hidden>No weapons match that search.</p>
+      </section>
+
+      <section class="page" id="page-attachments">
+        <div class="page-heading"><div><p class="eyebrow">CONFIGURATION LIBRARY</p><h1>Attachment <span>Library</span></h1><p>Attachment names are sample options and need in-game verification.</p></div></div>
+        <div id="attachment-list" class="attachment-grid"></div>
+      </section>
+
+      <section class="page" id="page-builder">
+        <div class="page-heading"><div><p class="eyebrow">PERSONAL CONFIGURATION</p><h1>Loadout <span>Builder</span></h1><p>Choose weapons and configure each weapon separately.</p></div><span class="local-tag">SAVES LOCALLY</span></div>
+        <div class="builder-layout">
+          <div class="builder-main"><div class="panel"><div class="panel-heading"><div><p class="eyebrow">STEP 01</p><h2>Add weapons</h2></div><span class="muted" id="builder-count">0 selected</span></div><div class="filters compact"><label class="search-field"><span>⌕</span><input id="builder-search" type="search" placeholder="Find a weapon..." autocomplete="off"></label><select id="builder-category" aria-label="Filter builder weapons"><option value="all">All categories</option></select></div><div id="builder-pick-list" class="pick-list"></div></div>
+            <div class="panel selected-panel"><div class="panel-heading"><div><p class="eyebrow">STEP 02</p><h2>Your selected gear</h2></div><span class="muted">Configure below</span></div><div id="selected-weapons"><p class="empty-state">No weapons added yet. Choose one from the catalogue above.</p></div></div>
+          </div>
+          <aside class="panel loadout-details"><p class="eyebrow">STEP 03</p><h2>Save your loadout</h2><label class="field-label" for="loadout-title">Loadout name</label><input class="text-field" id="loadout-title" maxlength="50" placeholder="e.g. Patrol setup"><label class="field-label" for="loadout-description">Description</label><textarea class="text-field" id="loadout-description" rows="4" maxlength="240" placeholder="What is this setup for?"></textarea><div class="weight-warning" id="weight-warning" hidden>⚠ More than 3 weapons selected. You may be overweight. Consider reducing your gear.</div><div class="pass-warning" id="pass-warning" hidden>⚠ This loadout includes a Game Pass item. Check the in-game requirement before using it.</div><button class="button button-primary full-width" id="save-loadout">Save Loadout</button><button class="button button-secondary full-width" id="clear-builder">Clear Builder</button><p class="fine-print">Your loadouts are stored in this browser on this device. Clearing browser site data may erase them.</p></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-saves">
+        <div class="page-heading"><div><p class="eyebrow">YOUR PERSONAL COLLECTION</p><h1>My <span>Saves</span></h1><p>Loadouts saved in this browser.</p></div><button class="button button-primary" data-page-link="builder">＋ New Loadout</button></div>
+        <div id="saved-loadouts" class="saved-grid"></div><p id="saves-empty" class="empty-state">You haven't saved any loadouts yet. Create one to get started.</p>
+      </section>
+
+      <section class="page" id="page-guides">
+        <div class="page-heading"><div><p class="eyebrow">FIELD MANUAL</p><h1>Rules &amp; <span>Guides</span></h1><p>A place for confirmed game rules and practical explanations.</p></div></div>
+        <div class="notice"><span>i</span><p>No official rule entries have been verified for this page yet. We will add rules only when we have a reliable source, rather than making them up.</p></div>
+        <div class="guide-card"><h2>How this section will work</h2><p>Each guide can include the rule, a plain-language explanation, examples, source information, and reference images when available.</p><span class="local-tag">CONTENT TO BE VERIFIED</span></div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-heading"><div><p class="eyebrow">PROJECT INFORMATION</p><h1>About the <span>Project</span></h1><p>A personal and community-made companion for Town by DecodeUnicode.</p></div></div>
+        <div class="guide-card"><h2>Independent community project</h2><p>This tool is not affiliated with Roblox or the game's developers. The current catalogue is demo content used to build and test the website. Names, statistics, Game Pass requirements, and attachment compatibility must be checked in-game before being treated as accurate.</p><h3>Privacy &amp; saved data</h3><p>Loadouts are saved with browser local storage. They are not uploaded to an account or shared with other visitors. Your saved loadouts stay in this browser profile unless you clear its site data.</p></div>
+      </section>
+
+      <footer class="app-footer"><span>TOWN LOADOUT MAKER <b>·</b> IN DEVELOPMENT</span><span>UNOFFICIAL COMMUNITY TOOL</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
