@@ -1,12 +1,34 @@
 {
-  "project": "Town Armory",
-  "current_version": "1.0.0",
+  "project": "Town Loadout Maker",
+  "current_version": "0.2.0",
   "updates": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-12",
+      "title": "Loadout maker foundation",
+      "changes": [
+        "Rebuilt the home screen and navigation for a dedicated loadout maker workspace",
+        "Added sample catalogue entries: three primary weapons, three pistols, and two melee weapons",
+        "Added sample attachment options and placeholder stat displays",
+        "Added per-weapon attachment selection in the loadout builder",
+        "Added local browser saving, editing, duplicating, and deleting of loadouts",
+        "Added Game Pass requirement warnings and an overweight warning for more than three selected weapons",
+        "Added starter pages for Rules and Guides, My Saves, Attachments, and About"
+      ],
+      "notes": [
+        "Weapon names, statistics, attachment compatibility, and Game Pass requirements are demo placeholders and are not verified in-game.",
+        "Saved loadouts use browser local storage and do not sync between devices."
+      ]
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-12",
       "title": "Database foundation",
-      "changes": ["Created the responsive website shell", "Added searchable weapon catalogue and category filtering", "Established versioned data and update folders"]
+      "changes": [
+        "Created the responsive website shell",
+        "Added searchable weapon catalogue and category filtering",
+        "Established versioned data and update folders"
+      ]
     }
   ]
 }
