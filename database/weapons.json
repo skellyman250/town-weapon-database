@@ -1,6 +1,88 @@
 {
   "schema_version": 1,
   "game": "Town by DecodeUnicode",
+  "data_status": "DEMO DATA — names, stats, and attachment compatibility are placeholders and have not been verified in-game.",
   "last_verified": null,
-  "weapons": []
+  "weapons": [
+    {
+      "id": "rifle-01",
+      "name": "M4A1",
+      "category": "Primary",
+      "type": "Assault Rifle",
+      "description": "Sample rifle entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 34, "fire_rate": 72, "accuracy": 68, "handling": 70},
+      "attachments": ["Red Dot Sight", "ACOG Scope", "Suppressor", "Vertical Grip", "Laser"]
+    },
+    {
+      "id": "rifle-02",
+      "name": "AK-74",
+      "category": "Primary",
+      "type": "Assault Rifle",
+      "description": "Sample rifle entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 41, "fire_rate": 62, "accuracy": 59, "handling": 57},
+      "attachments": ["Holographic Sight", "Suppressor", "Angled Grip", "Laser"]
+    },
+    {
+      "id": "rifle-03",
+      "name": "SCAR-H",
+      "category": "Primary",
+      "type": "Battle Rifle",
+      "description": "Sample rifle entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 46, "fire_rate": 55, "accuracy": 74, "handling": 52},
+      "attachments": ["EOTech Sight", "ACOG Scope", "Ergo Grip", "Muzzle Brake"]
+    },
+    {
+      "id": "pistol-01",
+      "name": "Glock 17",
+      "category": "Secondary",
+      "type": "Pistol",
+      "description": "Sample pistol entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 24, "fire_rate": 66, "accuracy": 65, "handling": 86},
+      "attachments": ["Suppressor", "Laser", "Extended Magazine"]
+    },
+    {
+      "id": "pistol-02",
+      "name": "M1911",
+      "category": "Secondary",
+      "type": "Pistol",
+      "description": "Sample pistol entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 32, "fire_rate": 48, "accuracy": 72, "handling": 78},
+      "attachments": ["Suppressor", "Extended Magazine", "Red Dot Sight"]
+    },
+    {
+      "id": "pistol-03",
+      "name": "Desert Eagle",
+      "category": "Secondary",
+      "type": "Heavy Pistol",
+      "description": "Sample pistol entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 48, "fire_rate": 35, "accuracy": 70, "handling": 48},
+      "attachments": ["Red Dot Sight", "Laser"]
+    },
+    {
+      "id": "melee-01",
+      "name": "Combat Knife",
+      "category": "Melee",
+      "type": "Melee",
+      "description": "Sample melee entry. Demo stats only.",
+      "game_pass": false,
+      "stats": {"damage": 38, "fire_rate": 80, "accuracy": 0, "handling": 92},
+      "attachments": []
+    },
+    {
+      "id": "melee-02",
+      "name": "Shovel",
+      "category": "Melee",
+      "type": "Melee",
+      "description": "Sample melee entry. Check the in-game Game Pass requirement before use.",
+      "game_pass": true,
+      "stats": {"damage": 52, "fire_rate": 42, "accuracy": 0, "handling": 54},
+      "attachments": []
+    }
+  ]
 }
